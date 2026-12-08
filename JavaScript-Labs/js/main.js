@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  /* ---------- 1. Menu trên điện thoại ---------- */
+
   var navToggle = document.getElementById("navToggle");
   var navLinks = document.getElementById("navLinks");
   if (navToggle && navLinks) {
@@ -15,7 +15,6 @@
     });
   }
 
-  /* ---------- 2. Hiệu ứng gõ chữ ở phần giới thiệu ---------- */
   var typed = document.getElementById("typed");
   if (typed) {
     var phrases = ["phản hồi người dùng", "kiểm tra dữ liệu form", "cập nhật giỏ hàng", "tạo hiệu ứng với jQuery", "lấy dữ liệu bằng AJAX"];
@@ -73,7 +72,7 @@
     counters.forEach(function (el) { el.textContent = el.getAttribute("data-count") + (el.getAttribute("data-suffix") || ""); });
   }
 
-  /* ---------- 4. Tabs "Kiến thức đã học" ---------- */
+
   var tabButtons = document.querySelectorAll(".tab-btn");
   tabButtons.forEach(function (btn) {
     btn.addEventListener("click", function () {
@@ -105,7 +104,7 @@
   var toTopBtn = document.getElementById("toTop");
   if (toTopBtn) toTopBtn.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
 
-  /* ---------- 6. Ngày cập nhật ---------- */
+
   var updated = document.getElementById("lastUpdated");
   if (updated && document.lastModified) {
     var d = new Date(document.lastModified);
