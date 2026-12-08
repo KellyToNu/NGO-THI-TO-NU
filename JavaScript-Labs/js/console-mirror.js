@@ -1,15 +1,4 @@
-/* =====================================================================
-   console-mirror.js  –  Công cụ hỗ trợ minh chứng (do sinh viên viết)
-   ---------------------------------------------------------------------
-   - Ghi lại console.log / warn / error / info, alert() và lỗi chưa bắt
-     (uncaught error) rồi hiển thị trong một khung "Console" ngay trên
-     trang. Các hàm gốc vẫn được gọi bình thường, nên DevTools của trình
-     duyệt vẫn hiển thị đầy đủ như bài Lab yêu cầu.
-   - Nếu thẻ <script> có thuộc tính data-repl, khung console sẽ có thêm
-     ô nhập lệnh để chạy thử biểu thức JavaScript (giống tab Console).
-   Mục đích: giúp kết quả của console/alert nhìn thấy được trên GitHub
-   Pages và khi chụp ảnh màn hình minh chứng.
-   ===================================================================== */
+
 (function () {
   "use strict";
 
