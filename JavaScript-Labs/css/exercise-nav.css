@@ -1,9 +1,4 @@
-/* =========================================================
-   Thanh điều hướng nhỏ dùng chung cho mọi trang Exercise
-   (chỉ dùng thẻ <nav>, <a>, <strong> để không ảnh hưởng
-   các bộ chọn DOM/jQuery của bài Lab)
-   Màu theo mệnh Thành Đầu Thổ: nâu đất – vàng – đỏ cam
-   ========================================================= */
+
 .ex-topbar {
   display: flex;
   flex-wrap: wrap;
@@ -29,7 +24,7 @@
 .ex-topbar strong { color: #ffffff; font-weight: 700; }
 .ex-topbar .ex-home { margin-left: auto; }
 
-/* Ghi chú / hướng dẫn nhỏ của sinh viên trên trang Exercise */
+
 .ex-note {
   max-width: 960px;
   margin: 12px auto;
