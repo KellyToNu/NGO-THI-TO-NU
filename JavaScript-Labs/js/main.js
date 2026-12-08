@@ -1,8 +1,4 @@
-/* =====================================================================
-   main.js – tương tác cho trang chủ và trang danh sách Lab
-   Áp dụng kiến thức Lab 08 (hàm, mảng, đối tượng) và Lab 09 (DOM, sự kiện)
-   – viết bằng JavaScript thuần, không cần thư viện.
-   ===================================================================== */
+
 (function () {
   "use strict";
 
@@ -39,7 +35,7 @@
     setTimeout(tick, 2200);
   }
 
-  /* ---------- 3. Hiện dần các khối khi cuộn & đếm số ---------- */
+
   function animateCount(el) {
     var target = parseInt(el.getAttribute("data-count"), 10);
     var suffix = el.getAttribute("data-suffix") || "";
@@ -89,7 +85,7 @@
     });
   });
 
-  /* ---------- 5. Đánh dấu menu theo mục đang xem ---------- */
+ 
   var sections = document.querySelectorAll("section[id]");
   var menuLinks = document.querySelectorAll('.nav-links a[href^="#"]');
   function onScroll() {
