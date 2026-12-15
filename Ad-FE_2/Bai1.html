@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Tạo responsive</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,
+
+initial-scale=1.0">
+    <style>
+      .left,
+      .right {
+        height: 400px;
+      }
+
+      .left {
+        background: blue;
+        float: left;
+        width: 70%;
+      }
+
+      .right {
+        background: red;
+        float: right;
+        width: 30%;
+      }
+      @media only screen and (max-width: 769px){
+        .left,.right{
+            width: 100%
+            }
+        }
+    /* Nếu chiều rộng của trình duyệt từ 320px đến 480px thì ẩn class Right */
+      @media only screen and (max-width: 480px) and (min-width: 320px){
+        .right{
+            display: none;
+            }
+        }
+    /* Nếu ở chế độ máy in thì ẩn class Left */
+      @media only print{
+        .left{
+            display: none;
+            }
+        .right{
+            width: 100%;
+            }
+        }
+   body {
+        background-color: #525252;
+      }
+    </style>
+  </head>
+
+  <body>
+
+
+   <body>
+    <div class="container">
+        <div class="left"> LEFT </div>
+        <div class="right"> RIGHT </div>
+    </div>
+
+    <!-- Lớn hơn 960 hiển thị logo UEH; 480: CTD; còn lại BIT -->
+    <picture>
+        <source width = "300px" media="(min-width:960px)" srcset="https://ueh.edu.vn/images/logo-header.png">
+        <source width = "300px" media="(min-width:480px)" srcset="https://ctd.ueh.edu.vn/wp-content/uploads/2023/07/cropped-TV_trang_CTD.png">
+        <img width = "300px" alt="..." src="https://www.ueh.edu.vn/schools/college/images/logo/bit-header-logo.png">
+    </picture>
+
+</body>
+</html>
